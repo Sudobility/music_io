@@ -7,8 +7,8 @@
       "devDependencies": {
         "@breezystack/lamejs": "~1.2.7",
         "@eslint/js": "~10.0.1",
-        "@sudobility/music_codecs": "^0.2.72",
-        "@sudobility/music_types": "^0.13.72",
+        "@sudobility/music_codecs": "^0.2.73",
+        "@sudobility/music_types": "^0.13.73",
         "@types/node": "~22.20.5",
         "@typescript-eslint/eslint-plugin": "~8.72.0",
         "@typescript-eslint/parser": "~8.72.0",
@@ -23,9 +23,9 @@
       },
       "peerDependencies": {
         "@breezystack/lamejs": "^1.2.7",
-        "@sudobility/music_codecs": "^0.2.72",
-        "@sudobility/music_types": "^0.13.72",
-        "@sudobility/types": "^1.11.2",
+        "@sudobility/music_codecs": "^0.2.73",
+        "@sudobility/music_types": "^0.13.73",
+        "@sudobility/types": "^1.11.3",
         "fast-xml-parser": ">=5.0.0",
         "react-native-fs": ">=2.20.0",
         "react-native-share": ">=10.0.0",
@@ -128,9 +128,9 @@
 
     "@standard-schema/spec": ["@standard-schema/spec@1.1.0", "", {}, "sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w=="],
 
-    "@sudobility/music_codecs": ["@sudobility/music_codecs@0.2.72", "https://npm.pkg.github.com/download/@sudobility/music_codecs/0.2.72/09530175aa3d3ead288df283374ec826df56dd19", { "peerDependencies": { "@sudobility/music_types": "^0.13.72" } }, "sha512-abMBko9kazH81e4hDiPFHc+yrVZ2sYLoWhs1E9d7KjKamZ5lxang4eZVedHJPM6IjJxcxLVE4iKhHBdrSIgXhg=="],
+    "@sudobility/music_codecs": ["@sudobility/music_codecs@0.2.73", "https://npm.pkg.github.com/download/@sudobility/music_codecs/0.2.73/c57d9451584c4b438d100a19260352fa5e67199d", { "peerDependencies": { "@sudobility/music_types": "^0.13.73" } }, "sha512-4e1KSxbQyhquGTN+RqWDQSIxp2Bc12oIcTmTnbT9apx8wUPEoepIbqUx1QcYnP4xiYA4CD2+3HE7Rrn/jMCwKQ=="],
 
-    "@sudobility/music_types": ["@sudobility/music_types@0.13.72", "https://npm.pkg.github.com/download/@sudobility/music_types/0.13.72/dfcb8734e5e1b3d9d5e58d2d2caf8e592a4942d6", { "peerDependencies": { "@sudobility/types": "^1.11.2", "immer": "^10.0.0 || ^11.0.0", "zod": "^4.0.0" } }, "sha512-XEfiu0DcYHih/yvcaBxJ9bRd6f+wiy7KjWoaMrzvgiD4uWiBRh0WaJKJgGHzVcWXVDZ6BZbW6VjBuVxxEgcKmA=="],
+    "@sudobility/music_types": ["@sudobility/music_types@0.13.73", "https://npm.pkg.github.com/download/@sudobility/music_types/0.13.73/bf4fda7660da7f1ac81c593f29aa25bc2dd11637", { "peerDependencies": { "@sudobility/types": "^1.11.3", "immer": "^10.0.0 || ^11.0.0", "zod": "^4.0.0" } }, "sha512-KeLM0jE7ab/CX8vwIu5yify5lJUQ37fhb3762du2yRWCiSY+bjF77za3Xoyyra+oMyqUSLVRZMK8zV5INWNCwA=="],
 
     "@sudobility/types": ["@sudobility/types@1.11.2", "https://npm.pkg.github.com/download/@sudobility/types/1.11.2/d6d0b1809eaca31ef737646032cc431111b58a49", {}, "sha512-gg+bPtcOGNETDt9oNdjcn7R22EfFWmRxMOhj0ADwulBJ9tJ4NaMaXkrTtkWF+figSDZqmD9a9kodgOHseq8gsQ=="],
 
